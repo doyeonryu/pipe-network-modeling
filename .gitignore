@@ -1,0 +1,27 @@
+# 공개 대상만 허용 (화이트리스트)
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+# 코드: 공통 모듈 + 단일관 실행 파일
+!/code/
+/code/*
+!/code/common.py
+!/code/section.py
+!/code/boundary.py
+!/code/fdm.py
+!/code/network.py
+!/code/solver.py
+!/code/run.py
+!/code/single_pipe.py
+# 관망 추가 시: !/code/network_example.py
+
+# 결과: 경우별 폴더
+!/result/
+/result/*
+!/result/single_pipe/
+# 관망 추가 시: !/result/network/
+
+__pycache__/
+*.pyc

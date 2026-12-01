@@ -1,0 +1,3 @@
+# 설치: pip install -r requirements.txt
+numpy>=1.24        # 배열, 행렬 계산
+matplotlib>=3.7    # 결과 그래프
