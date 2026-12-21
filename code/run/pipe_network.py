@@ -89,7 +89,7 @@ plt.rcParams["axes.unicode_minus"] = False
 # ── 입력 (관망, SI) ──────────────────────────────────────────────
 MODELS = ["KINEMATIC", "DIFFUSIVE", "DYNAMIC"]
 COLORS = {"KINEMATIC": "tab:blue", "DIFFUSIVE": "tab:orange", "DYNAMIC": "tab:green"} # 모델별 선 색 (tab10)
-STYLES = {"KINEMATIC": "-", "DIFFUSIVE": "--", "DYNAMIC": "-"} # 모델별 선 모양: DIFFUSIVE 와 DYNAMIC 이 거의 같아 겹치므로 DIFFUSIVE 를 점선으로 위에
+STYLES = {"KINEMATIC": "-", "DIFFUSIVE": "--", "DYNAMIC": "-."} # 모델별 선 모양: DIFFUSIVE 와 DYNAMIC 이 거의 같아 겹치므로 DIFFUSIVE 는 점선으로 위에, DYNAMIC 은 1점 쇄선
 INFLOW_COLOR = "tab:gray" # 유입 선 색 (tab10)
 N_MAN = 0.01 # 관 Manning n
 L_PIPE = 120.0 # 관 길이 [m] (400 ft 반올림, 경사 유지)

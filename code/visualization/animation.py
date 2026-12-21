@@ -361,14 +361,14 @@ __PLOTLY__
 </div>
 <div id="plot"></div>
 <table id="stats"></table>
-<div class="note">그래프 위를 끌면 확대, 더블클릭하면 원래대로, 범례를 누르면 그 선을 끄고 켭니다. 슬라이더를 움직여도 확대는 유지됩니다.<br>
+<div class="note">그래프 위를 끌면 확대, 더블클릭하면 원래대로, 범례를 누르면 그 선을 끄고 켠다. 슬라이더를 움직여도 확대는 유지된다.<br>
   지연 = 출구 유출 첨두 시각 − 총 유입량 첨두 시각, 감쇠 = 유출 첨두 / 유입 첨두.
-  범람이 있으면 유출이 관 용량에서 평평해져 첨두 시각이 정해지지 않으므로 – 로 표시합니다.</div>
+  범람이 있으면 유출이 관 용량에서 평평해져 첨두 시각이 정해지지 않으므로 – 로 표시한다.</div>
 <script>
 const DATA = __DATA__;
 const MODELS = ["KINEMATIC", "DIFFUSIVE", "DYNAMIC"];
 const MCOL = {KINEMATIC: "#1f77b4", DIFFUSIVE: "#ff7f0e", DYNAMIC: "#2ca02c"};  // tab10
-const MDASH = {KINEMATIC: "solid", DIFFUSIVE: "dash", DYNAMIC: "solid"};     // PNG 와 같게: DIFFUSIVE 점선
+const MDASH = {KINEMATIC: "solid", DIFFUSIVE: "dash", DYNAMIC: "dashdot"};   // PNG 와 같게: DIFFUSIVE 점선, DYNAMIC 1점 쇄선
 const DRAW = ["KINEMATIC", "DYNAMIC", "DIFFUSIVE"];                          // 그리는 순서: 점선을 맨 위에
 const CCOL = ["#d62728", "#9467bd", "#e377c2", "#17becf"];                     // 관별: 모델 색과 겹치지 않는 tab10
 const GRAY = "#7f7f7f", BROWN = "#8c564b";
@@ -406,7 +406,7 @@ function menu(name, opts, value, onchange, disabled) {
   const sel = document.createElement("select");
   for (const [v, txt] of opts) { const o = document.createElement("option"); o.value = v; o.textContent = txt; sel.appendChild(o); }
   sel.value = value; sel.disabled = !!disabled;
-  if (disabled) lab.title = "이 경우에는 이 조건이 하나뿐입니다";
+  if (disabled) lab.title = "이 경우에는 이 조건이 하나뿐이다";
   sel.onchange = () => onchange(sel.value);
   lab.appendChild(sel);
   document.getElementById("menus").appendChild(lab);
@@ -562,7 +562,7 @@ document.getElementById("play").onclick = () => {
   }, 100);
 };
 const hash = decodeURIComponent(location.hash.slice(1));   // 주소 끝 #조건이름 으로 처음 조건
-setScenario(DATA.find(s => s.key === hash) || DATA.find(s => s.key === "pulse_L5_S0.2") || DATA.find(s => s.key === "net_rain_circular") || DATA[0]);
+setScenario(DATA.find(s => s.key === hash) || DATA.find(s => s.key === "net_rain_circular") || DATA[0]);
 </script></body></html>
 """
 
